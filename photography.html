@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photography📸</title>
+    <style>
+      a {
+        display: block;
+        text-align: center;
+        margin: 10px 0;
+        color: #b38b6d;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+        padding: 40px 20px;
+        background: linear-gradient(
+          135deg,
+          #f8f4e9 0%,
+          #e8d8c5 50%,
+          #d4c1ae 100%
+        );
+      }
+      .dark {
+        background: linear-gradient(
+          135deg,
+          #3a3226 0%,
+          #5d4b36 50%,
+          #7a674f 100%
+        );
+        color: #f0e6d6;
+      }
+      .dark .container {
+        background: #2a241b;
+        color: #f0e6d6;
+      }
+      .dark a {
+        color: #d4b38b;
+      }
+      .dark .button {
+        border-color: #d4b38b;
+        color: #f0e6d6;
+        background: #3a3226;
+      }
+      .dark .button:hover {
+        background: #d4b38b;
+        color: #2a241b;
+      }
+      img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 5px;
+        object-fit: cover;
+      }
+      h1 {
+        text-align: center;
+      }
+      h2 {
+        text-align: center;
+      }
+      p {
+        font-family: Georgia, "Times New Roman", Times, serif;
+        font-size: 18px;
+        line-height: 1.5;
+        margin: 20px 0;
+      }
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        margin: 20px 0;
+      }
+      .container {
+        max-width: 800px;
+        background: #fffaf0;
+        padding: 30px;
+        border-radius: 10px;
+        margin: 0 auto;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+      .button {
+        display: block;
+        margin: 20px auto;
+        border: 1px solid #b38b6d;
+        background: #fffaf0;
+        font-size: 20px;
+        border-radius: 6px;
+        padding: 10px 15px;
+        transition: all 0.3s;
+        cursor: pointer;
+        text-align: center;
+      }
+      .button:hover {
+        background: #b38b6d;
+        color: white;
+      }
+      .video-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+      }
+      .camera-lens-close-up {
+        border-radius: 10px;
+        transition: transform 150ms ease-in-out, filter 200ms ease-in;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+      .camera-lens-close-up:hover {
+        transform: scale(1.05);
+        filter: contrast(75%);
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+      }
+      .photo-booth {
+        border-radius: 10px;
+        transition: transform 150ms ease-in-out, filter 200ms ease-in;
+      }
+      .photo-booth:hover {
+        transform: scale(1.05) rotate(1deg);
+        filter: contrast(75%) brightness(1.05);
+      }
+      .person-holding-camera {
+        border-radius: 10px;
+        transition: transform 150ms ease-in-out, filter 200ms ease-in;
+      }
+      .person-holding-camera:hover {
+        transform: scale(1.05) translate(-5px);
+        filter: contrast(75%);
+      }
+      .color-film {
+        border-radius: 10px;
+        transition: transform 150ms ease-in-out, filter 200ms ease-in;
+      }
+      .color-film:hover {
+        transform: scale(1.05);
+        filter: contrast(75%) saturate(1.1);
+      }
+      footer {
+        text-align: center;
+        margin: 20px 0 0;
+        padding: 20px;
+        color: #5d4b36;
+      }
+
+      @media (max-width: 600px) {
+        .gallery {
+          grid-template-columns: 1fr;
+        }
+        .container {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <button class="button" id="themeToggle">Dark Theme</button>
+      <h1>Photography📸</h1>
+      <h2>Through the lens</h2>
+
+      <a href="https://en.wikipedia.org/wiki/Photography" target="_blank">
+        Learn more on Wikipedia
+      </a>
+
+      <div class="gallery">
+        <img
+          src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600"
+          alt="Camera lens close-up"
+          class="camera-lens-close-up"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?w=600"
+          alt="Photo booth"
+          class="photo-booth"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1605325811528-c5640fb2ac1a?w=600"
+          alt="Person holding camera"
+          class="person-holding-camera"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1541966712669-03c3a01172bc?w=600"
+          alt="Color film"
+          class="color-film"
+        />
+      </div>
+
+      <p>
+        Photography is the art, application, and practice of creating images by
+        recording light, either electronically by means of an image sensor, or
+        chemically by means of a light-sensitive material such as photographic
+        film.
+      </p>
+
+      <a
+        href="https://www.youtube.com/watch?v=3KbWP5mDBfE"
+        target="_blank"
+        class="button video-button"
+      >
+        Watch Photography Tutorial ▶️
+      </a>
+    </div>
+
+    <script>
+      const themeToggle = document.getElementById("themeToggle");
+      const body = document.querySelector("body");
+      const footer = document.querySelector("footer");
+
+      themeToggle.addEventListener("click", function () {
+        body.classList.toggle("dark");
+
+        if (body.classList.contains("dark")) {
+          themeToggle.textContent = "Light Theme";
+          footer.style.color = "#f0e6d6";
+        } else {
+          themeToggle.textContent = "Dark Theme";
+          footer.style.color = "#5d4b36";
+        }
+      });
+    </script>
+    <footer>Coded by Asanda Mbutho 👩🏽💻</footer>
+  </body>
+</html>
